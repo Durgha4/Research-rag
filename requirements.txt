@@ -1,0 +1,33 @@
+# Core Framework
+langchain
+langchain-community
+langgraph
+
+# Groq LLM Integration
+langchain-groq
+groq
+
+# Document Processing
+pypdf
+unstructured
+python-magic
+
+# Vector Store
+chromadb
+
+# Embeddings
+sentence-transformers
+langchain-huggingface
+
+# Utilities
+pydantic
+python-dotenv
+tiktoken
+numpy
+
+# Web Interface
+streamlit
+
+# Optional but recommended (APIs / Deployment)
+fastapi
+uvicorn
